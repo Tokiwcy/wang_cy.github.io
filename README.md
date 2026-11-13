@@ -7,6 +7,8 @@ A compact, responsive academic homepage for GitHub Pages.
 - Profile photo and contact links
 - Research news and current projects
 - Experience and education
+- SilentEHR accepted to the EACL 2027 Main Conference
+- NECA arXiv preprint and BehaviorICL research project
 - Clinical-note utility paper accepted to IEEE BIBM 2026 (CCF-B)
 - BDPIE oral paper at ICIC 2026 with its official Springer DOI
 
