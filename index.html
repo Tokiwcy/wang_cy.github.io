@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Academic homepage of Chenyang Wang, a Data Science and Analytics undergraduate at the National University of Singapore." />
   <meta name="theme-color" content="#eeeeee" />
-  <meta property="og:title" content="Chenyang Wang | Academic Homepage" />
+  <meta property="og:title" content="Chenyang Wang Hompage" />
   <meta property="og:description" content="Selected publications, projects, experience, and education." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="profile.png" />
-  <title>Chenyang Wang | Academic Homepage</title>
+  <title>Chenyang Wang Hompage</title>
   <link rel="icon" type="image/png" href="profile.png" />
-  <link rel="stylesheet" href="styles.css?v=academic-1" />
+  <link rel="stylesheet" href="styles.css?v=academic-2" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -65,7 +65,7 @@
     </section>
 
     <section id="projects">
-      <h2>Current Research Project</h2>
+      <h2>Current Research Projects</h2>
       <h3>In-Context Learning with Medical Guidelines and Past Diagnostic Cases</h3>
       <p>
         I study how vision-language models (VLMs) can use in-context learning to improve diagnostic predictions.
@@ -73,13 +73,19 @@
         cases with known diagnoses. I’m investigating how to combine the recommendations and examples in
         the same prompt to help the model interpret the evidence in the new case.
       </p>
+
+      <h3 id="silentehr-plus">SilentEHR+</h3>
+      <p>
+        This project builds on <a href="#silentehr">SilentEHR</a>, my study of how clinical models interpret
+        findings that a patient’s record leaves unmentioned.
+      </p>
     </section>
 
     <section id="news">
       <h2>News</h2>
       <ul>
-        <li><time datetime="2026-11">Nov 2026</time> My paper <a href="#silentehr">SilentEHR</a> was accepted to the <strong>EACL 2027 Main Conference</strong>.</li>
         <li><time datetime="2026-11">Nov 2026</time> Our preprint <a href="#taskvicl">TaskVICL</a> is now on <a href="https://arxiv.org/abs/2611.28081">arXiv</a>.</li>
+        <li><time datetime="2026-11">Nov 2026</time> My paper <a href="#silentehr">SilentEHR</a> was accepted to the <strong>EACL 2027 Main Conference</strong>.</li>
         <li><time datetime="2026-09">Sep 2026</time> Our <a href="#clinotes">clinical notes paper</a> was accepted for an oral presentation at IEEE BIBM 2026.</li>
         <li><time datetime="2026-07">Jul 2026</time> Our paper <a href="#bdpie">BDPIE</a> was presented orally at ICIC 2026.</li>
       </ul>
@@ -87,21 +93,6 @@
 
     <section id="publications">
       <h2>Publications and Preprints</h2>
-      <article id="silentehr">
-        <h3>SilentEHR: Auditing Closed-World Extrapolation in Frozen Patient Representations</h3>
-        <p class="authors"><strong>Chenyang Wang</strong></p>
-        <p><em>EACL 2027 · Main Conference</em> (Accepted)</p>
-        <details>
-          <summary>Summary</summary>
-          <p>
-            When a clinical note omits a finding, do models treat that silence as evidence against it?
-            Across 11,466 matched examples covering 16 clinical concepts and 80 patient backgrounds, frozen
-            encoders classified 91–99% of unmentioned cases as “Refuted” despite 96–99% accuracy on explicit evidence.
-            Training with an “Unknown” label substantially reduced this error.
-          </p>
-        </details>
-      </article>
-
       <article id="taskvicl">
         <h3><a href="https://arxiv.org/abs/2611.28081">TaskVICL: Task-Conditioned Decoder States for Visual In-Context Learning</a></h3>
         <p class="authors"><strong>Chenyang Wang</strong>, Jiamo Hu, Chengrui Wu, Lingyue Chen, Jianguo Chen, Xun Xu, and Xulei Yang</p>
@@ -118,6 +109,21 @@
             layers before it answers. Across eight datasets, TaskVICL-Raw improved average accuracy over the
             strongest training-free baseline by 3.30 percentage points on Qwen3-VL and 1.41 on InternVL3.5.
             TaskVICL-Proj further improved classification with a learned projection.
+          </p>
+        </details>
+      </article>
+
+      <article id="silentehr">
+        <h3>SilentEHR: Auditing Closed-World Extrapolation in Frozen Patient Representations</h3>
+        <p class="authors"><strong>Chenyang Wang</strong></p>
+        <p><em>EACL 2027 · Main Conference</em> (Accepted)</p>
+        <details>
+          <summary>Summary</summary>
+          <p>
+            When a clinical note omits a finding, do models treat that silence as evidence against it?
+            Across 11,466 matched examples covering 16 clinical concepts and 80 patient backgrounds, frozen
+            encoders classified 91–99% of unmentioned cases as “Refuted” despite 96–99% accuracy on explicit evidence.
+            Training with an “Unknown” label substantially reduced this error.
           </p>
         </details>
       </article>
