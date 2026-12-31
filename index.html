@@ -4,17 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Academic homepage of Chenyang Wang, a Data Science and Analytics undergraduate at the National University of Singapore." />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#eeeeee" />
   <meta property="og:title" content="Chenyang Wang | Academic Homepage" />
   <meta property="og:description" content="Selected publications, projects, experience, and education." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="profile.png" />
   <title>Chenyang Wang | Academic Homepage</title>
   <link rel="icon" type="image/png" href="profile.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=academic-1" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -32,273 +29,151 @@
     }
   </script>
 </head>
-<body>
-  <header class="site-header">
-    <div class="nav-shell">
-      <a class="brand" href="#top">Chenyang Wang</a>
-      <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#news">News</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#education">Education</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="top" class="page-shell">
-    <aside class="profile" aria-label="Profile">
-      <img class="profile-photo" src="profile.png" alt="Portrait of Chenyang Wang" width="253" height="328" />
-      <div class="profile-copy">
+<body id="top">
+  <main>
+    <header class="profile">
+      <div>
         <h1>Chenyang Wang</h1>
-        <p class="profile-role">Data Science &amp; Analytics undergraduate<br />National University of Singapore</p>
+        <p class="role">Undergraduate Student</p>
+        <address>
+          Email: <a href="mailto:e1155460@u.nus.edu">e1155460[AT]u.nus.edu</a><br />
+          Data Science &amp; Analytics<br />
+          College of Humanities and Sciences<br />
+          Faculty of Science<br />
+          National University of Singapore<br />
+          Singapore<br />
+          <a href="https://github.com/Tokiwcy">[GitHub]</a>
+          <a href="https://www.linkedin.com/in/chenyang-wang-6b2875291/">[LinkedIn]</a>
+        </address>
       </div>
+      <img src="profile.png" alt="Chenyang Wang" width="253" height="328" />
+    </header>
 
-      <ul class="profile-links" aria-label="Contact and profiles">
-        <li><span class="link-icon" aria-hidden="true">⌖</span><span>Singapore</span></li>
-        <li>
-          <span class="link-icon" aria-hidden="true">@</span>
-          <a href="mailto:e1155460@u.nus.edu">Email</a>
-        </li>
-        <li>
-          <span class="link-icon" aria-hidden="true">⌘</span>
-          <a href="https://github.com/Tokiwcy" target="_blank" rel="noreferrer">GitHub</a>
-        </li>
-        <li>
-          <span class="link-icon" aria-hidden="true">in</span>
-          <a href="https://www.linkedin.com/in/chenyang-wang-6b2875291/" target="_blank" rel="noreferrer">LinkedIn</a>
-        </li>
+    <section id="about">
+      <h2>Biography</h2>
+      <p id="education">
+        I am an undergraduate at the <a href="https://www.nus.edu.sg/">National University of Singapore</a> (NUS),
+        pursuing a B.Sc. (Hons.) in Data Science &amp; Analytics. I joined NUS in 2023 on the Science and Technology
+        Merit Scholarship and expect to graduate in 2027.
+      </p>
+      <p id="experience">
+        Since 2026, I have been a research assistant intern at the
+        <a href="https://www.a-star.edu.sg/i2r">A*STAR Institute for Infocomm Research (I²R)</a> in Singapore.
+        My work there includes studying how clinical prediction models use evidence in
+        <a href="#clinotes">ICU notes</a> and <a href="#neca">records of similar patients</a>.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Current Research Project</h2>
+      <h3>In-Context Learning with Medical Guidelines and Past Diagnostic Cases</h3>
+      <p>
+        I study how vision-language models (VLMs) can use in-context learning to improve diagnostic predictions.
+        For each new case, the model retrieves relevant recommendations from medical guidelines and similar
+        cases with known diagnoses. I’m investigating how to combine the recommendations and examples in
+        the same prompt to help the model interpret the evidence in the new case.
+      </p>
+    </section>
+
+    <section id="news">
+      <h2>News</h2>
+      <ul>
+        <li><time datetime="2026-11">Nov 2026</time> My paper <a href="#silentehr">SilentEHR</a> was accepted to the <strong>EACL 2027 Main Conference</strong>.</li>
+        <li><time datetime="2026-11">Nov 2026</time> Our preprint <a href="#taskvicl">TaskVICL</a> is now on <a href="https://arxiv.org/abs/2611.28081">arXiv</a>.</li>
+        <li><time datetime="2026-09">Sep 2026</time> Our <a href="#clinotes">clinical notes paper</a> was accepted for an oral presentation at IEEE BIBM 2026.</li>
+        <li><time datetime="2026-07">Jul 2026</time> Our paper <a href="#bdpie">BDPIE</a> was presented orally at ICIC 2026.</li>
       </ul>
+    </section>
 
-    </aside>
+    <section id="publications">
+      <h2>Publications and Preprints</h2>
+      <article id="silentehr">
+        <h3>SilentEHR: Auditing Closed-World Extrapolation in Frozen Patient Representations</h3>
+        <p class="authors"><strong>Chenyang Wang</strong></p>
+        <p><em>EACL 2027 · Main Conference</em> (Accepted)</p>
+        <details>
+          <summary>Summary</summary>
+          <p>
+            When a clinical note omits a finding, do models treat that silence as evidence against it?
+            Across 11,466 matched examples covering 16 clinical concepts and 80 patient backgrounds, frozen
+            encoders classified 91–99% of unmentioned cases as “Refuted” despite 96–99% accuracy on explicit evidence.
+            Training with an “Unknown” label substantially reduced this error.
+          </p>
+        </details>
+      </article>
 
-    <article class="content">
-      <section id="about" class="content-section intro-section">
-        <p class="kicker">Hello, I’m Chenyang.</p>
-        <h2>Academic profile and selected work.</h2>
-        <p class="lead">
-          I am a Data Science &amp; Analytics undergraduate at the
-          <strong>National University of Singapore</strong> and a research assistant intern at
-          <strong>A*STAR Institute for Infocomm Research (I²R)</strong>.
-        </p>
+      <article id="taskvicl">
+        <h3><a href="https://arxiv.org/abs/2611.28081">TaskVICL: Task-Conditioned Decoder States for Visual In-Context Learning</a></h3>
+        <p class="authors"><strong>Chenyang Wang</strong>, Jiamo Hu, Chengrui Wu, Lingyue Chen, Jianguo Chen, Xun Xu, and Xulei Yang</p>
         <p>
-          This page highlights selected publications, research projects, experience, and education.
+          <em>arXiv preprint, 2026</em>
+          <a href="https://arxiv.org/abs/2611.28081">[arXiv]</a>
+          <a href="https://arxiv.org/pdf/2611.28081">[PDF]</a>
         </p>
-      </section>
+        <details>
+          <summary>Summary</summary>
+          <p>
+            The same image can call for different examples depending on whether the question asks about an object
+            or its surroundings. TaskVICL selects examples by comparing the frozen model’s decoder states across
+            layers before it answers. Across eight datasets, TaskVICL-Raw improved average accuracy over the
+            strongest training-free baseline by 3.30 percentage points on Qwen3-VL and 1.41 on InternVL3.5.
+            TaskVICL-Proj further improved classification with a learned projection.
+          </p>
+        </details>
+      </article>
 
-      <section id="news" class="content-section">
-        <div class="section-title">
-          <span class="section-mark" aria-hidden="true">01</span>
-          <h2>News</h2>
-        </div>
-        <div class="news-list">
-          <div class="news-item">
-            <time datetime="2026-11">Nov 2026</time>
-            <p>
-              <a href="#silentehr">SilentEHR</a> was accepted to the EACL 2027 Main Conference.
-            </p>
-          </div>
-          <div class="news-item">
-            <time datetime="2026-09">Sep 2026</time>
-            <p>
-              Our paper <a href="#clinotes">When Do Clinical Text Embeddings Help?</a> was accepted to IEEE BIBM 2026 (CCF-B).
-            </p>
-          </div>
-          <div class="news-item">
-            <time datetime="2026-07">Jul 2026</time>
-            <p>
-              Our paper <a href="#bdpie">BDPIE</a> was presented as an oral at ICIC 2026 and published in the Springer proceedings.
-            </p>
-          </div>
-          <div class="news-item">
-            <time datetime="2026">2026</time>
-            <p>Joined A*STAR I²R as a research intern, working on retrieval and evidence-aware AI for healthcare.</p>
-          </div>
-          <div class="news-item">
-            <time datetime="2023">2023</time>
-            <p>Received the Science and Technology Merit Scholarship at NUS.</p>
-          </div>
-        </div>
-      </section>
+      <article id="neca">
+        <h3><a href="https://arxiv.org/abs/2610.40420">NECA: Neighbor Event Curve Augmentation for Multi-Horizon ICU Deterioration Prediction</a></h3>
+        <p class="authors"><strong>Chenyang Wang</strong>, Theresa Jiawei Tang, Xinran Liu, Xinyu Lu, and Xulei Yang</p>
+        <p>
+          <em>arXiv preprint, 2026</em>
+          <a href="https://arxiv.org/abs/2610.40420">[arXiv]</a>
+          <a href="https://arxiv.org/pdf/2610.40420">[PDF]</a>
+        </p>
+        <details>
+          <summary>Summary</summary>
+          <p>
+            NECA uses the timing of organ dysfunction in similar ICU patients to estimate risk over 6, 12, 24, and 42 hours.
+            Across four tasks and seven learners, average PR-AUC and ROC-AUC improved on PhysioNet 2012 and a subset of
+            4,000 MIMIC-IV stays. On PhysioNet 2012, PR-AUC for neurological dysfunction rose from 0.461 to 0.557.
+          </p>
+        </details>
+      </article>
 
-      <section id="publications" class="content-section">
-        <div class="section-title">
-          <span class="section-mark" aria-hidden="true">02</span>
-          <h2>Publications</h2>
-        </div>
+      <article id="clinotes">
+        <h3>When Do Clinical Text Embeddings Help? A Controlled Utility Analysis for Multimodal ICU Prediction</h3>
+        <p class="authors"><strong>Chenyang Wang*</strong>, Jiawei Tang, Xinran Liu, Yuxin Liu, and Yitao Ma</p>
+        <p><em>IEEE BIBM 2026</em> (Oral Presentation, CCF-B)</p>
+        <details>
+          <summary>Summary</summary>
+          <p>
+            In 21,011 MIMIC-III ICU stays, early clinical notes added predictive information beyond structured
+            measurements, shuffled notes, random vectors, and documentation metadata. Selective Note Fusion
+            achieved an AUROC of 0.901 and an AUPRC of 0.579 using notes for 72.4% of patients.
+          </p>
+        </details>
+      </article>
 
-        <article class="publication" id="silentehr">
-          <div class="publication-year">2027</div>
-          <div>
-            <p class="publication-venue">EACL 2027 · Main Conference · Accepted</p>
-            <h3>SilentEHR: Auditing Closed-World Extrapolation in Frozen Patient Representations</h3>
-            <p class="authors"><strong>Chenyang Wang</strong></p>
-            <p class="publication-summary">
-              SilentEHR audits whether frozen clinical encoders mistake unmentioned evidence for negative evidence.
-              Across 11,466 matched examples spanning 16 clinical concepts and 80 patient backgrounds, strong encoders
-              mapped 91–99% of unmentioned cases to Refuted while retaining 96–99% accuracy on explicit evidence;
-              explicit Unknown supervision substantially reduced this closed-world extrapolation.
-            </p>
-          </div>
-        </article>
+      <article id="bdpie">
+        <h3><a href="https://doi.org/10.1007/978-981-92-3551-3_16">Bi-dimensional Plug-in Enhancement for Tabular Learning: Explicit Feature and Sample Interaction for House Price Prediction</a></h3>
+        <p class="authors"><strong>Chenyang Wang</strong>, Xinyu Lu, Zhuoyu Zhang, Jiamo Hu, Chenghao Yuan, and Yichuan Liu</p>
+        <p>
+          <em>ICIC 2026</em> (Oral Presentation, Springer CCIS 3038)
+          <a href="https://doi.org/10.1007/978-981-92-3551-3_16">[DOI]</a>
+          <a href="https://link.springer.com/chapter/10.1007/978-981-92-3551-3_16">[Springer]</a>
+          <a href="https://github.com/Tokiwcy/Bi-dimensional-feature-enhancement">[Code]</a>
+        </p>
+        <details>
+          <summary>Summary</summary>
+          <p>
+            BDPIE combines information from neighboring samples with language model embeddings of individual features.
+            Across five housing datasets, it reduced root mean squared error by an average of 7.52%.
+          </p>
+        </details>
+      </article>
+    </section>
 
-        <article class="publication" id="neca">
-          <div class="publication-year">2026</div>
-          <div>
-            <p class="publication-venue">arXiv Preprint · arXiv:2610.40420</p>
-            <h3>NECA: Neighbor Event Curve Augmentation for Multi-Horizon ICU Deterioration Prediction</h3>
-            <p class="authors"><strong>Chenyang Wang</strong>, Theresa Jiawei Tang, Xinran Liu, Xinyu Lu, and Xulei Yang</p>
-            <p class="publication-summary">
-              NECA retrieves similar historical patients and turns their event onset times into cumulative risk features
-              over 6, 12, 24, and 42 hours. On PhysioNet 2012 and a 4,000-stay MIMIC-IV subset, it improves average
-              PR-AUC and ROC-AUC across four organ dysfunction tasks and seven learners; neurological PR-AUC on
-              PhysioNet 2012 rises from 0.461 to 0.557.
-            </p>
-            <div class="publication-links">
-              <a href="https://arxiv.org/abs/2610.40420" target="_blank" rel="noreferrer">arXiv</a>
-              <a href="https://arxiv.org/pdf/2610.40420" target="_blank" rel="noreferrer">PDF</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="publication" id="clinotes">
-          <div class="publication-year">2026</div>
-          <div>
-            <p class="publication-venue">IEEE BIBM 2026 · Oral Presentation · CCF-B</p>
-            <h3>When Do Clinical Text Embeddings Help? A Controlled Utility Analysis for Multimodal ICU Prediction</h3>
-            <p class="authors"><strong>Chenyang Wang*</strong>, Jiawei Tang, Xinran Liu, Yuxin Liu, and Yitao Ma</p>
-            <p class="publication-summary">
-              A controlled study of 21,011 MIMIC-III ICU stays shows that patient-matched early-note embeddings add signal beyond structured time series, shuffled notes, random vectors, and documentation metadata. Selective Note Fusion uses notes for 72.4% of patients while improving AUROC to 0.901 and AUPRC to 0.579, demonstrating that clinical text is conditionally rather than uniformly useful.
-            </p>
-          </div>
-        </article>
-
-        <article class="publication" id="bdpie">
-          <div class="publication-year">2026</div>
-          <div>
-            <p class="publication-venue">ICIC 2026 · Oral Presentation · Springer CCIS 3038</p>
-            <h3>Bi-dimensional Plug-in Enhancement for Tabular Learning: Explicit Feature and Sample Interaction for House Price Prediction</h3>
-            <p class="authors">
-              <strong>Chenyang Wang</strong>, Xinyu Lu, Zhuoyu Zhang, Jiamo Hu, Chenghao Yuan, and Yichuan Liu
-            </p>
-            <p class="publication-summary">
-              BDPIE combines sample-level neighborhood aggregation with feature-level LLM embedding augmentation.
-              Across five real-estate benchmarks, it improves most learner–dataset pairs with a 7.52% average relative test gain.
-            </p>
-            <div class="publication-links">
-              <a href="https://doi.org/10.1007/978-981-92-3551-3_16" target="_blank" rel="noreferrer">DOI</a>
-              <a href="https://link.springer.com/chapter/10.1007/978-981-92-3551-3_16" target="_blank" rel="noreferrer">Springer</a>
-              <a href="https://github.com/Tokiwcy/Bi-dimensional-feature-enhancement" target="_blank" rel="noreferrer">Code</a>
-            </div>
-          </div>
-        </article>
-      </section>
-
-      <section id="projects" class="content-section">
-        <div class="section-title">
-          <span class="section-mark" aria-hidden="true">03</span>
-          <h2>Research Projects</h2>
-        </div>
-
-        <div class="project-list">
-          <article class="project" id="behavioricl">
-            <div class="project-meta">
-              <span>Visual In-Context Learning</span>
-              <span>08/2026 — Present</span>
-            </div>
-            <h3>BehaviorICL</h3>
-            <p class="project-deck">Task-Conditioned Decoder States for Visual In-Context Learning</p>
-            <p>
-              BehaviorICL selects demonstrations using the frozen target VLM’s task-conditioned decoder states before
-              answer generation. It represents each image and task with hidden states at the final input position across
-              decoder layers. The training-free BehaviorICL-Raw averages cosine similarities between corresponding
-              normalized layer states and supplies retrieved examples with their original answers to the same VLM.
-              Across two models and seven datasets, Raw beats RICES in 12 of 14 comparisons and GPT-MM and DeTriever
-              on all five Qwen classification tasks. A supervised projection, BehaviorICL-Proj, further improves
-              classification and reasoning. Query, layer, and attention analyses, plus a fixed-neighbor CUB intervention,
-              show how task conditioning and reference answers help recover initially incorrect predictions.
-            </p>
-          </article>
-
-          <article class="project">
-            <div class="project-meta">
-              <span>Clinical IR</span>
-              <span>05/2026 — Present</span>
-            </div>
-            <h3>TRACE</h3>
-            <p class="project-deck">Task-conditioned guideline retrieval from patient profiles.</p>
-            <p>
-              TRACE segments discharge summaries into section-specific queries for three transition-of-care needs across
-              MIMIC-III and MIMIC-IV. Against 323 cardiovascular and metabolic guidelines, it reaches nDCG@10 ≈ 0.52
-              and outperforms whole-profile, compressed-query, multi-paraphrase, and task-agnostic baselines; judgments
-              were validated through LLM evaluation and blinded human annotation.
-            </p>
-          </article>
-
-          <article class="project">
-            <div class="project-meta">
-              <span>Representation Learning</span>
-              <span>06/2026 — 08/2026</span>
-            </div>
-            <h3>LREF</h3>
-            <p class="project-deck">Learning to rewrite from embedding failures.</p>
-            <p>
-              LREF generates task-relevant semantic views from systematic frozen-encoder failures and concatenates them
-              with the original representations without encoder fine-tuning. It improves accuracy by approximately three
-              percentage points and transfers to clinical text classification and low-resource medical NLP.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section id="experience" class="content-section">
-        <div class="section-title">
-          <span class="section-mark" aria-hidden="true">04</span>
-          <h2>Experience</h2>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-date">2026 — Present</div>
-            <div>
-              <h3>A*STAR Institute for Infocomm Research (I²R)</h3>
-              <p class="timeline-role">Research Intern · Singapore</p>
-              <p>Clinical NLP, retrieval, patient representations, and evidence-aware AI for healthcare.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="education" class="content-section">
-        <div class="section-title">
-          <span class="section-mark" aria-hidden="true">05</span>
-          <h2>Education</h2>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-date">2023 — 2027</div>
-            <div>
-              <h3>National University of Singapore</h3>
-              <p class="timeline-role">B.Sc. (Hons.) in Data Science &amp; Analytics</p>
-              <p>College of Humanities and Sciences · Faculty of Science</p>
-              <p class="detail">Science and Technology Merit Scholarship</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <footer class="site-footer">
-        <p>© <span id="year"></span> Chenyang Wang</p>
-        <a href="#top">Back to top ↑</a>
-      </footer>
-    </article>
+    <footer><a href="#top">Back to top ↑</a></footer>
   </main>
-
-  <script src="script.js"></script>
 </body>
 </html>
