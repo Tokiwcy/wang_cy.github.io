@@ -86,8 +86,6 @@
         physician-written discharge summaries and locate the supporting evidence in the medical record.
         Two physicians independently annotated 500 MIMIC-IV cases. We evaluated seven models on
         316 cases for omission detection and 78 for evidence localization.
-      </p>
-      <p>
         Some models detected every case with an omission but also flagged over 99% of cases without one.
         GPT-6.1 Sol correctly located the evidence in 57 cases. In 29 of those cases, it cited the same
         chart entry even when we withheld the discharge summary. This suggests that a model can find a
@@ -102,7 +100,6 @@
         <li><time datetime="2026-11">Nov 2026</time> Our preprint <a href="#taskvicl">TaskVICL</a> is now on <a href="https://arxiv.org/abs/2611.28081">arXiv</a>.</li>
         <li><time datetime="2026-11">Nov 2026</time> My paper <a href="#silentehr">SilentEHR</a> was accepted to the <strong>EACL 2027 Main Conference</strong>.</li>
         <li><time datetime="2026-09">Sep 2026</time> Our <a href="#clinotes">clinical notes paper</a> was accepted for an oral presentation at IEEE BIBM 2026.</li>
-        <li><time datetime="2026-07">Jul 2026</time> Our paper <a href="#bdpie">BDPIE</a> was presented orally at ICIC 2026.</li>
       </ul>
     </section>
 
@@ -110,7 +107,8 @@
       <h2>Publications and Preprints</h2>
       <article id="taskvicl">
         <h3><a href="https://arxiv.org/abs/2611.28081">TaskVICL: Task-Conditioned Decoder States for Visual In-Context Learning</a></h3>
-        <p class="authors"><strong>Chenyang Wang</strong>, Jiamo Hu, Chengrui Wu, Lingyue Chen, Jianguo Chen, Xun Xu, and Xulei Yang</p>
+        <p class="authors"><strong>Chenyang Wang</strong>, Jiamo Hu, Chengrui Wu, Lingyue Chen, Jianguo Chen, Xun Xu<sup>†</sup>, and Xulei Yang<sup>†</sup></p>
+        <p><small><sup>†</sup> Corresponding authors</small></p>
         <p>
           <em>arXiv preprint, 2026</em>
           <a href="https://arxiv.org/abs/2611.28081">[arXiv]</a>
@@ -171,24 +169,6 @@
             In 21,011 MIMIC-III ICU stays, early clinical notes added predictive information beyond structured
             measurements, shuffled notes, random vectors, and documentation metadata. Selective Note Fusion
             achieved an AUROC of 0.901 and an AUPRC of 0.579 using notes for 72.4% of patients.
-          </p>
-        </details>
-      </article>
-
-      <article id="bdpie">
-        <h3><a href="https://doi.org/10.1007/978-981-92-3551-3_16">Bi-dimensional Plug-in Enhancement for Tabular Learning: Explicit Feature and Sample Interaction for House Price Prediction</a></h3>
-        <p class="authors"><strong>Chenyang Wang</strong>, Xinyu Lu, Zhuoyu Zhang, Jiamo Hu, Chenghao Yuan, and Yichuan Liu</p>
-        <p>
-          <em>ICIC 2026</em> (Oral Presentation, Springer CCIS 3038)
-          <a href="https://doi.org/10.1007/978-981-92-3551-3_16">[DOI]</a>
-          <a href="https://link.springer.com/chapter/10.1007/978-981-92-3551-3_16">[Springer]</a>
-          <a href="https://github.com/Tokiwcy/Bi-dimensional-feature-enhancement">[Code]</a>
-        </p>
-        <details>
-          <summary>Summary</summary>
-          <p>
-            BDPIE combines information from neighboring samples with language model embeddings of individual features.
-            Across five housing datasets, it reduced root mean squared error by an average of 7.52%.
           </p>
         </details>
       </article>

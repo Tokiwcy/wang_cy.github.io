@@ -11,13 +11,6 @@ A compact, responsive academic homepage for GitHub Pages.
 - [TaskVICL](https://arxiv.org/abs/2611.28081) and [NECA](https://arxiv.org/abs/2610.40420) preprints
 - Current project on in-context learning with medical guidelines and past diagnostic cases
 - Clinical-note utility paper accepted to IEEE BIBM 2026 (CCF-B)
-- BDPIE oral paper at ICIC 2026 with its official Springer DOI
-
-## Publication link
-
-**Bi-dimensional Plug-in Enhancement for Tabular Learning: Explicit Feature and Sample Interaction for House Price Prediction**
-
-DOI: [10.1007/978-981-92-3551-3_16](https://doi.org/10.1007/978-981-92-3551-3_16)
 
 ## Local preview
 
